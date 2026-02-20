@@ -2,14 +2,18 @@
 #include<stdlib.h>
 int main(){
     FILE *fp;
-    fp=fopen("example.txt","w");
+    fp=fopen("student.txt","w");
+    
     
     if(fp==NULL){
         puts("File could not be opened");
         exit(1);
         }
+        fprintf(fp,"Name:Rahul\n");
+        fprintf(fp,"Marks:85\n");
 
-        puts("Fille opened successfully,Perfoeming operstions...");
+        
         fclose(fp);
+        printf("Data written to File successfully.\n");
         return 0;
 }
